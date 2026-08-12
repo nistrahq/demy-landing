@@ -2,6 +2,8 @@
 
 [English](./README.md) | [Español](./README.es.md)
 
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
+
 El sitio público de **Demy**, el producto multiplataforma de Nistra para la gestión de academias. Presenta el producto, explica su funcionamiento, muestra precios y equipo, y ofrece a las academias un canal directo de contacto.
 
 ## Experiencia
